@@ -1,37 +1,21 @@
 <!doctype html>
-<html lang="de-CH">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#fbf5e9">
-<meta name="description" content="Kochbuch mit Rezepten und Wochenplan für zwei.">
-<title>Zwei am Tisch | Rezepte und Wochenplan</title>
+<html lang="de-CH"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffbf4">
+<meta name="referrer" content="no-referrer">
+<title>Zwei am Tisch · Kochbuch</title>
 <link rel="stylesheet" href="style.css">
-<script src="recipes.js" defer></script>
-<script src="guide.js" defer></script>
-<script src="app.js" defer></script>
-</head>
+<script defer src="recipes.js"></script><script defer src="engine.js"></script><script defer src="art.js"></script><script defer src="app.js"></script></head>
 <body>
-<a class="skip" href="#main">Zum Inhalt</a>
-<header class="mast">
- <div class="mast-inner">
-  <a class="brand" href="#rezepte"><svg aria-hidden="true" width="31" height="31" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 19c4-.5 7-4 7-8 4 1 6 4 4 7-2 3-6 4-9 2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg> Zwei am Tisch</a>
-  <button id="preferences" class="quiet" type="button">Portionen & Ziele</button>
- </div>
-</header>
-<nav id="nav" aria-label="Hauptnavigation" class="nav">
- <a href="#rezepte" data-view="rezepte"><span aria-hidden="true">◫</span> Rezepte</a>
- <a href="#plan" data-view="plan"><span aria-hidden="true">▦</span> Mein Plan</a>
- <a href="#fasten" data-view="fasten"><span aria-hidden="true">◉</span> Fasten & Aufbau</a>
+<a href="#main" class="skip">Zum Inhalt</a>
+<header><div class="wrap mast"><a class="brand" href="#rezepte"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="13" fill="#ff532e"/><g fill="none" stroke="#fff8dc" stroke-width="3" stroke-linecap="round"><path d="M10 10v6q3 5 6 0v-6m-3 0v17m11 0V10q-5 4-4 10h4"/></g></svg>Zwei am Tisch</a><button id="preferences" class="quiet">Portionen</button></div></header>
+<nav id="nav" aria-label="Hauptnavigation">
+<a href="#rezepte" data-view="rezepte">Rezepte</a>
+<a href="#vorrat" data-view="vorrat">Vorrat</a>
+<a href="#plan" data-view="plan">Plan</a>
+<a href="#meine" data-view="meine">Meine</a>
 </nav>
-<main class="wrap" id="main" tabindex="-1">
- <noscript>Für Suche und Wochenplanung bitte JavaScript aktivieren.</noscript>
-</main>
-<footer class="footer wrap"><button id="sources" class="link" type="button">Quellen & Hinweise</button><span>Plan und Einstellungen bleiben in diesem Browser.</span></footer>
-<dialog id="sheet" aria-label="Details">
- <div class="sheet-top"><button class="quiet" id="close-sheet" type="button" aria-label="Dialog schliessen">Schliessen ×</button></div>
- <div id="sheet-body"></div>
-</dialog>
-<div id="notice" class="visually-hidden" role="status"></div>
-</body>
-</html>
+<main id="main" class="wrap" tabindex="-1"><noscript>Bitte JavaScript aktivieren, um das Kochbuch zu verwenden.</noscript></main>
+<footer class="wrap"><button id="sources" class="link">Quellen &amp; Hinweise</button> <span>Alle Einträge bleiben in diesem Browser.</span></footer>
+<dialog id="sheet" aria-label="Details"><div class="sheet-top"><button class="quiet" id="close-sheet" aria-label="Dialog schliessen">Schliessen ×</button></div><div id="sheet-body"></div></dialog>
+<div id="notice" role="status"></div></body></html>
